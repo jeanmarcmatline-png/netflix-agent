@@ -1,0 +1,6 @@
+﻿.env
+seen_titles.json
+agent.log
+cron.log
+__pycache__/
+*.pyc
